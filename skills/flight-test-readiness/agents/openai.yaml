@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flight Test Readiness"
+  short_description: "UAV software preflight safety review"
+  default_prompt: "Use Flight Test Readiness to review this UAV software change before bench, tether, hover, or field testing."

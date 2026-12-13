@@ -1,0 +1,4 @@
+interface:
+  display_name: "PX4 ModalAI Integration"
+  short_description: "PX4 and VOXL companion integration"
+  default_prompt: "Use PX4 ModalAI Integration to inspect this autopilot-companion issue and propose checks across both sides."

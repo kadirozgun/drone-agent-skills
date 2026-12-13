@@ -1,0 +1,4 @@
+interface:
+  display_name: "PX4 Development"
+  short_description: "PX4 firmware and flight-safety workflow"
+  default_prompt: "Use PX4 Development to inspect this PX4 task, plan validation, and identify flight-safety risks."

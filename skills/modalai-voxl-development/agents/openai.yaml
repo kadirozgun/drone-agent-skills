@@ -1,0 +1,4 @@
+interface:
+  display_name: "ModalAI VOXL Development"
+  short_description: "VOXL services and target debugging"
+  default_prompt: "Use ModalAI VOXL Development to inspect this VOXL software task and propose a safe build, deploy, and debug workflow."

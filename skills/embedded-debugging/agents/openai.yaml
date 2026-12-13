@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded Debugging"
+  short_description: "Embedded logs, builds, and target triage"
+  default_prompt: "Use Embedded Debugging to diagnose this embedded failure from logs, commands, target context, and constraints."
